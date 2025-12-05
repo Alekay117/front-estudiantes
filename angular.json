@@ -88,7 +88,9 @@
               "browserTarget": "front-estudiantes:build:production"
             },
             "development": {
-              "browserTarget": "front-estudiantes:build:development"
+              "browserTarget": "front-estudiantes:build:development",
+              "proxyConfig": "proxy.conf.json"
+              
             }
           },
           "defaultConfiguration": "development"
@@ -119,5 +121,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": false
   }
 }
